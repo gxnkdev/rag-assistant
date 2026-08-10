@@ -5,6 +5,8 @@ questions and get answers grounded only in what those documents actually
 say — the model is instructed to say "I don't know" rather than guess, and
 every answer cites which excerpt it came from.
 
+![RAG Assistant screenshot](docs/screenshot.png)
+
 ## How it works
 
 1. **Upload** — a document (`.txt` or `.pdf`) is split into overlapping text
